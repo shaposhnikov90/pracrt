@@ -1,0 +1,44 @@
+body {
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    padding: 40px 50px;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    
+
+}
+
+.box-1 {
+    width: 380px;
+    height: 521px;
+
+}
+
+.box-1__image1 {
+    width: 380px;
+    height: 264px;
+    background-color: aqua;
+    background-image: url('../images/img1.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+.box-1__image_cat1 {
+    width: 100%;
+    height: auto;
+    position: absolute;
+
+}
+
+.like {
+    background-image: url('../images/like.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
